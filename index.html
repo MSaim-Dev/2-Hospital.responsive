@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <title>MediCare Hospital</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Medi<span>Care</span></div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <label for="menu-toggle" class="nav_hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero_overlay"></div>
+            <div class="hero_content">
+                <p class="hero_tagline">Trusted Healthcare Since 1995</p>
+                <h1>Your Health Is <br><span class="hero_accent">Our Priority</span></h1>
+                <p class="hero_desc">World-class medical care with compassion and
+                    excellence. Your wellbeing is at the heart of everything we do.</p>
+                <div class="hero_buttons">
+                    <a href="#services" class="btn btn--primary">Our Services</a>
+                    <a href="#contact" class="btn btn--outline">Book Appointment</a>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about_content">
+                <div class="about_text">
+                    <h2>About MediCare</h2>
+                    <p>MediCare Hospital has been serving the community for over 25 years.
+                        We are committed to providing the highest quality healthcare services
+                        with a team of experienced doctors and modern facilities.</p>
+                    <p>Our hospital is equipped with state-of-the-art technology and
+                        staffed by dedicated professionals who put patients first in
+                        everything they do.
+                        We continuously strive to improve our medical services through innovation, advanced healthcare
+                        practices, and ongoing staff development.</p>
+
+
+                    <div class="about_stats">
+                        <div class="stat">
+                            <span class="stat_number">25+</span>
+                            <span class="stat_label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat_number">150+</span>
+                            <span class="stat_label">Expert Doctors</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat_number">50k+</span>
+                            <span class="stat_label">Happy Patients</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about_image">
+                    <img src="img/about.jpg" width="500" height="400" alt="MediCare Hospital building and staff">
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="section_header">
+                <h2>Our Services</h2>
+                <p>We offer a wide range of medical services to care for you and your family.</p>
+                <div class="services_grid">
+                    <article class="card">
+                        <h3>Emergency Care</h3>
+                        <p>24/7 emergency medical services with rapid response teams
+                            always ready to help.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Cardiology</h3>
+                        <p>Advanced heart care with expert cardiologists and
+                            modern diagnostic equipment.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Pediatrics</h3>
+                        <p>Specialized healthcare for children from newborns
+                            to teenagers with gentle care.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Orthopedics</h3>
+                        <p>Complete bone and joint care including surgery,
+                            therapy and rehabilitation.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Neurology</h3>
+                        <p>Expert diagnosis and treatment of brain, spine
+                            and nervous system conditions.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Radiology</h3>
+                        <p>State-of-the-art imaging services including MRI,
+                            CT scan and X-ray.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Doctors Section -->
+        <section class="Doctors" id="doctors">
+            <div class="section_header">
+                <h2>Our Doctors</h2>
+                <p>Meet our team of experienced and dedicated medical professionals.</p>
+            </div>
+            <div class="doctors_grid">
+                <article class="card card--doctor">
+                    <img src="img/doct1.jpg" width="278" height="278" alt="Dr. Shahid Khan - Cardiologist">
+                    <div class="card_info">
+                        <h3>Dr. Shahid Khan</h3>
+                        <p class="card_role">Cardiologist</p>
+                        <p>15 years of experience in advanced
+                            cardiac care and heart surgery.</p>
+                    </div>
+                </article>
+                <article class="card card--doctor">
+                    <img src="img/doct2.jpg" width="278" height="278" alt="Dr. Ali Hassan - Neurologist">
+                    <div class="card_info">
+                        <h3>Dr. Ali Hassan</h3>
+                        <p class="card_role">Neurologist</p>
+                        <p>12 years of experience treating complex
+                            brain and nervous system disorders.</p>
+                    </div>
+                </article>
+                <article class="card card--doctor">
+                    <img src="img/doct3.jpg" width="278" height="278" alt="Dr. Ayesha Khan - Pediatrician">
+                    <div class="card_info">
+                        <h3>Dr. Ayesha Khan</h3>
+                        <p class="card_role">Pediatrician</p>
+                        <p>10 years of experience providing
+                            gentle and expert care for children.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="section_header">
+                <h2>Contact Us</h2>
+                <p>We are here for you 24/7. Reach out to us anytime.</p>
+            </div>
+            <div class="contact_grid">
+                <div class="contact_info">
+                    <h3>Get In Touch</h3>
+                    <p>📍 123 Medical Avenue, Health City</p>
+                    <p>📞 +92 300 1234567</p>
+                    <p>✉ info@medicare-hospital.com</p>
+                    <p>🕐 Open 24 Hours, 7 Days a Week</p>
+                </div>
+                <div class="contact_hours">
+                    <h3>Department Hours</h3>
+                    <p>Emergency — 24/7</p>
+                    <p>Outpatient — Mon to Sat, 9am to 6pm</p>
+                    <p>Laboratory — Mon to Sat, 8am to 8pm</p>
+                    <p>Pharmacy — 24/7</p>
+                </div>
+                <div class="contact_appointment">
+                    <h3>Book Appointment</h3>
+                    <p>Call us or visit in person to book
+                        your appointment with our specialists.</p>
+                    <a href="tel:+923094142201" class="btn btn--primary">
+                        Call Now
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Footer Section -->
+        <footer>
+            <div class="footer_content">
+                <div class="footer_brand">
+                    <h3>MediCare Hospital</h3>
+                    <p>Providing world-class healthcare
+                        with compassion since 1995.</p>
+                </div>
+                <div class="footer_links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_contact">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Medical Avenue, Health City</p>
+                    <p>📞 +92 300 1234567</p>
+                    <p>✉ info@medicare-hospital.com</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 MediCare Hospital. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>
